@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title>Flask Form</title>
+        <style>
+            form {
+                margin: 0 auto;
+                max-width: 400px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+
+            input {
+                font-size: 28px;
+                margin-top: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <form action="/user" method="POST">
+            <input type="text" name="username" placeholder="Enter your username">
+            <input type="submit" value="Proceed to Your Page">
+        </form>
+    </body>
+</html>
